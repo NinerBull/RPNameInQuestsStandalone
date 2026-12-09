@@ -1,0 +1,50 @@
+## Interface: 120107, 50504, 38002, 20506, 16001, 11509
+## Title: RP Name in Quest Text - Standalone
+## Version: @project-version@
+## Notes: Customise what NPCs call your character in Quest Text and dialog.
+## Author: ConineSpiritwolf
+## SavedVariables: RPNameInQuestsStandaloneDB
+## DefaultState: enabled
+## OptionalDeps: Ace3, CallbackHandler-1.0, LibDBIcon-1.0, LibDataBroker-1.1, 
+
+## IconTexture: Interface\Icons\vas_namechange.blp
+## X-Category: 
+## X-Website:
+## X-Curse-Project-ID:
+## X-WoWI-ID: 
+## X-Wago-ID: 
+
+## Category: Roleplay
+## Category-deDE: Rollenspiel
+## Category-esES: Juego de rol
+## Category-esMX: Juego de rol
+## Category-frFR: Jeu de rôle
+## Category-itIT: Gioco di Ruolo
+## Category-koKR: 역할 수행
+## Category-ptBR: Interpretação de Papel
+## Category-ruRU: Ролевая игра
+## Category-zhCN: 角色扮演
+## Category-zhTW: 角色扮演
+
+# Embedded Libraries
+embeds.xml
+
+# Localisation
+locale/locale.enUS.lua
+# locale/locale.koKR.lua [AllowLoadTextLocale koKR]
+# locale/locale.frFR.lua [AllowLoadTextLocale frFR]
+# locale/locale.deDE.lua [AllowLoadTextLocale deDE]
+# locale/locale.zhCN.lua [AllowLoadTextLocale zhCN]
+# locale/locale.esES.lua [AllowLoadTextLocale esES]
+# locale/locale.zhTW.lua [AllowLoadTextLocale zhTW]
+# locale/locale.esMX.lua [AllowLoadTextLocale esMX]
+# locale/locale.ruRU.lua [AllowLoadTextLocale ruRU]
+# locale/locale.ptBR.lua [AllowLoadTextLocale ptBR]
+# locale/locale.itIT.lua [AllowLoadTextLocale itIT]
+
+# Main Files
+Core.lua
+HelperFunctions.lua
+API.lua
+Options.lua
+AddonCompartment.lua
