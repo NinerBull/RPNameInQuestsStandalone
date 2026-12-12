@@ -326,7 +326,7 @@ function RPNameInQuestsStandaloneAddon.API:ReturnRPClass()
 	if (RPNameInQuestsStandaloneAddon.db.char.customClassName ~= 1 and RPNameInQuestsStandaloneAddon.db.char.customClassNameText ~= "") then
 		return RPNameInQuestsStandaloneAddon.db.char.customClassNameText
 	else
-		return UnitRace("player")
+		return UnitClass("player")
 	end
 
 end
