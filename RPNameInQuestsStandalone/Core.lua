@@ -19,7 +19,8 @@ function RPNameInQuestsStandaloneAddon:OnEnable()
 
 	self:GenerateOptions()
 	
-	local profiles = LibStub("AceDBOptions-3.0"):GetOptionsTable(self.db)
+	--local profiles = LibStub("AceDBOptions-3.0"):GetOptionsTable(self.db)
+
 	
 	AC:RegisterOptionsTable("RPNameInQuestsStandaloneAddon_Options", self.optionsData)
 	
