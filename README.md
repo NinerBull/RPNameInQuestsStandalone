@@ -1,21 +1,21 @@
 > [!NOTE]
-> Are you a [Total RP 3](https://github.com/Total-RP/Total-RP-3) User? Get the [TRP3 version of this addon instead](https://github.com/NinerBull/tRP3_RPNameInQuests), for enhanced functionality! 
+> Are you a [Total RP 3](https://github.com/Total-RP/Total-RP-3) User? Download the [TRP3 version of this addon](https://github.com/NinerBull/tRP3_RPNameInQuests) for enhanced functionality! 
 
-# RP Name in Quest Text - Standalone
+# RP Name in Quest Text Standalone
 An addon for World of Warcraft!
 
 ## About
 This addon enhances questing immersion by letting you choose what Name, Race and Class NPCs call you in Quest Text!
 
 ## Features
-* Replaces your Character's First Name name (e.g. `Bestwarreu`) with your Last Name, Full Name or a Custom Name in Quests, Gossip Text, and Says/Yells/Emotes from NPCs! 
-* Optionally, replace your OOC Race and Class Name (e.g. `Orc / Warrior`) with a custom Race and Class (e.g. `Ogre / Brawler`) in the same text.
+*   Replaces your Character's First Name with your Last Name, Full Name or a Custom Name in Quests, Gossip Text, and Says/Yells/Emotes from NPCs!
+*   Optionally, replace your Race and Class Name (e.g. `Orc / Warrior`) with a custom Race and Class (e.g. `Ogre / Brawler`) in the same text.
 
 ## Installation
 Download the latest version below, and unzip it in your `<warcraft>\<_version_>\Interface\Addons` folder if installing manually.
 
 ## Configuration
-Once installed, a new section will be added into Total RP 3's Config Window.
+Once installed, a new section will be added into the Addon Settings window.
 You can access it via one of the following:
 
 * From the Addon Settings, under 'RP Name in Quest Text'.
