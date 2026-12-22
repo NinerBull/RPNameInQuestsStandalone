@@ -1,6 +1,9 @@
 > [!NOTE]
 > Are you a [Total RP 3](https://github.com/Total-RP/Total-RP-3) User? Download the [TRP3 version of this addon](https://github.com/NinerBull/tRP3_RPNameInQuests) for enhanced functionality! 
 
+![Example Settings](https://cdn.wago.io/gallery/JXdbotoyOx7cdBgBsDZ8aUxdt0H9gnlc68WS7Gn0.jpg)
+
+
 # RP Name in Quest Text Standalone
 An addon for World of Warcraft!
 
