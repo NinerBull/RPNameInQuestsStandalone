@@ -8,11 +8,11 @@
 ## OptionalDeps: Ace3, CallbackHandler-1.0, LibDBIcon-1.0, LibDataBroker-1.1, 
 
 ## IconTexture: Interface\Icons\vas_namechange.blp
-## X-Category: 
-## X-Website:
-## X-Curse-Project-ID:
-## X-WoWI-ID: 
-## X-Wago-ID: 
+## X-Category: Roleplay
+## X-Website: https://github.com/NinerBull/RPNameInQuestsStandalone
+## X-Curse-Project-ID: 1885168
+## X-WoWI-ID: 27421
+## X-Wago-ID: QNlbgPKe
 
 ## Category: Roleplay
 ## Category-deDE: Rollenspiel
