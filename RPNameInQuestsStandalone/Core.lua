@@ -96,44 +96,42 @@ function RPNameInQuestsStandaloneAddon:OnEnable()
 	-- Quests, Dialog, Gossip Etc.
 	if (self.db.global.questText.textModQuestDialog == true) then
 	
-		
-		-- Retail and MoP
-		if (WOW_PROJECT_ID ~= WOW_PROJECT_CLASSIC) then
-		
-			-- If Kerzo Classic Quest Log is Installed
-			if (C_AddOns.IsAddOnLoaded("Kerzo Classic Quest Log")) then
-				GetQuestLogQuestTextRPNameQuestText = GetQuestLogQuestText
-				GetQuestLogQuestText = function(...) 
-					local questDescription, questObjectives = GetQuestLogQuestTextRPNameQuestText(...)
-					if (KerzosQuestLog and KerzosQuestLog.cfg and KerzosQuestLog.cfg.HabilitarIntegracionTRP3 == true) then
-						-- Do not modify Quest Text if Kerzo's modification is enabled
-						return questDescription, questObjectives
-					else
-						return RPNameInQuestsStandaloneAddon.API:CompleteRename(questDescription), questObjectives
-					end
-					
+		-- If Kerzo Classic Quest Log is Installed
+		if (C_AddOns.IsAddOnLoaded("Kerzo Classic Quest Log")) then
+			GetQuestLogQuestTextRPNameQuestText = GetQuestLogQuestText
+			GetQuestLogQuestText = function(...) 
+				local questDescription, questObjectives = GetQuestLogQuestTextRPNameQuestText(...)
+				if (C_AddOns.IsAddOnLoaded("totalRP3") and (KerzosQuestLog and KerzosQuestLog.cfg and KerzosQuestLog.cfg.HabilitarIntegracionTRP3 == true)) then
+					-- Do not modify Quest Text if Kerzo's modification is enabled
+					return questDescription, questObjectives
+				else
+					return RPNameInQuestsStandaloneAddon.API:CompleteRename(questDescription), questObjectives
 				end
+				
 			end
-			
-			-- Regular Quest Window
+		end
+		
+		-- Regular Quest Window
+		if (QuestInfo_Display) then
 			hooksecurefunc("QuestInfo_Display", function()
 				local thisQuestDescription = QuestInfoDescriptionText:GetText()
 				if (thisQuestDescription ~= nil) then
 					QuestInfoDescriptionText:SetText(RPNameInQuestsStandaloneAddon.API:CompleteRename(thisQuestDescription))
 				end
 			end)
-			
-			
+		end
 		
-		else
-			-- Classic
+		
+		-- Classic
+		if (QuestLog_UpdateQuestDetails) then
 			hooksecurefunc("QuestLog_UpdateQuestDetails", function()
 				local thisQuestDescription = QuestLogQuestDescription:GetText()
 				if (thisQuestDescription ~= nil) then
 					QuestLogQuestDescription:SetText(RPNameInQuestsStandaloneAddon.API:CompleteRename(thisQuestDescription))
 				end
 			end)
-		 end
+		end
+
 		
 		
 		if ((self.db.global.advanced.qtModMethod == 1 and not RPNameInQuestsStandaloneAddon.API:QuestTextAddonDetected()) or self.db.global.advanced.qtModMethod == 2) then
