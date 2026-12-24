@@ -1,5 +1,5 @@
 ## Interface: 120107, 50504, 38002, 20506, 16001, 11509
-## Title: RP Name in Quest Text - Standalone
+## Title: RP Name in Quest Text Standalone
 ## Version: @project-version@
 ## Notes: Customise what NPCs call your character in Quest Text and dialog.
 ## Author: ConineSpiritwolf
@@ -48,3 +48,4 @@ HelperFunctions.lua
 API.lua
 Options.lua
 AddonCompartment.lua
+TRP3APIWrap.lua

@@ -188,7 +188,7 @@ end
 
 -- Purposely Blank
 function RPNameInQuestsStandaloneAddon.API:ReturnRPNameUnit(thisUnit, withTitle)
-	return nil	
+	return UnitName(thisUnit)
 end
 
 

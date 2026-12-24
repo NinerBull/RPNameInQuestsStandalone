@@ -52,3 +52,9 @@ end
 function RPNameInQuestsStandaloneAddon:IsUsingGamepadUI()
 	return(InputUtil and InputUtil.IsGamepadUIEnabled and InputUtil.IsGamepadUIEnabled() == true)
 end
+
+function RPNameInQuestsStandaloneAddon:IsTRP3ModuleEnabled()
+	if (C_AddOns.IsAddOnLoaded("tRP3_RPNameInQuests")) then
+		return(TRP3_API and TRP3_API.module.isModuleLoaded("trp3_rpnameinquests"))
+	end
+end
