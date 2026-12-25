@@ -384,6 +384,9 @@ function RPNameInQuestsStandaloneAddon:OnEnable()
 		end
 	
 	end
+	
+	
+	self:CreateTRPAPIAliases()
 
 end
 

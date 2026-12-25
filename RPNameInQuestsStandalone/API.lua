@@ -119,12 +119,16 @@ function RPNameInQuestsStandaloneAddon.API:RPNameRename(textToRename, renameFull
 					textToRename = textToRename:gsub(string.upper(RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName() .. "%."),string.upper(thisCharName .. "."))
 					textToRename = textToRename:gsub(string.upper(RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName() .. "%?"),string.upper(thisCharName .. "?"))
 					textToRename = textToRename:gsub(string.upper(RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName() .. "!"),string.upper(thisCharName .. "!"))
+					textToRename = textToRename:gsub(string.upper(RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName() .. ";"),string.upper(thisCharName .. ";"))
+					textToRename = textToRename:gsub(string.upper(RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName() .. ":"),string.upper(thisCharName .. ":"))
 				
 					--textToRename = textToRename:gsub(", " .. RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName(),", " .. thisCharName)
 					textToRename = textToRename:gsub(RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName() .. "," ,thisCharName .. ",")
 					textToRename = textToRename:gsub(RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName() .. "%." ,thisCharName .. ".")
 					textToRename = textToRename:gsub(RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName() .. "%?" ,thisCharName .. "?")
 					textToRename = textToRename:gsub(RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName() .. "!" ,thisCharName .. "!")
+					textToRename = textToRename:gsub(RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName() .. ";" ,thisCharName .. ";")
+					textToRename = textToRename:gsub(RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName() .. ":" ,thisCharName .. ":")
 				
 				else
 					
@@ -146,6 +150,8 @@ function RPNameInQuestsStandaloneAddon.API:RPNameRename(textToRename, renameFull
 					textToRename = textToRename:gsub(string.upper(RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName() .. "%."),string.upper(thisCharName .. "."))
 					textToRename = textToRename:gsub(string.upper(RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName() .. "%?"),string.upper(thisCharName .. "?"))
 					textToRename = textToRename:gsub(string.upper(RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName() .. "!"),string.upper(thisCharName .. "!"))
+					textToRename = textToRename:gsub(string.upper(RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName() .. ";"),string.upper(thisCharName .. ";"))
+					textToRename = textToRename:gsub(string.upper(RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName() .. ":"),string.upper(thisCharName .. ":"))
 				
 				end
 				
@@ -154,6 +160,8 @@ function RPNameInQuestsStandaloneAddon.API:RPNameRename(textToRename, renameFull
 					textToRename = textToRename:gsub(RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName() .. "%." ,thisCharName .. ".")
 					textToRename = textToRename:gsub(RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName() .. "%?" ,thisCharName .. "?")
 					textToRename = textToRename:gsub(RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName() .. "!" ,thisCharName .. "!")
+					textToRename = textToRename:gsub(RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName() .. ";" ,thisCharName .. ";")
+					textToRename = textToRename:gsub(RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName() .. ":" ,thisCharName .. ":")
 				end
 			
 			else
@@ -188,6 +196,7 @@ end
 
 -- Purposely Blank
 function RPNameInQuestsStandaloneAddon.API:ReturnRPNameUnit(thisUnit, withTitle)
+	thisUnit = thisUnit or "player"
 	return UnitName(thisUnit)
 end
 
@@ -216,18 +225,24 @@ function RPNameInQuestsStandaloneAddon.API:RPRaceRename(textToRename)
 			thisTextToReturn = thisTextToReturn:gsub(RPNameInQuestsStandaloneAddon.RaceToChange .. "%." ,thisRaceName .. ".")
 			thisTextToReturn = thisTextToReturn:gsub(RPNameInQuestsStandaloneAddon.RaceToChange .. "%?" ,thisRaceName .. "?")
 			thisTextToReturn = thisTextToReturn:gsub(RPNameInQuestsStandaloneAddon.RaceToChange .. "!" ,thisRaceName .. "!")
+			thisTextToReturn = thisTextToReturn:gsub(RPNameInQuestsStandaloneAddon.RaceToChange .. ";" ,thisRaceName .. ";")
+			thisTextToReturn = thisTextToReturn:gsub(RPNameInQuestsStandaloneAddon.RaceToChange .. ":" ,thisRaceName .. ":")
 			
 			thisTextToReturn = thisTextToReturn:gsub(string.lower(", " .. RPNameInQuestsStandaloneAddon.RaceToChange),string.lower(", " .. thisRaceName))
 			thisTextToReturn = thisTextToReturn:gsub(string.lower(RPNameInQuestsStandaloneAddon.RaceToChange .. ","),string.lower(thisRaceName .. ","))
 			thisTextToReturn = thisTextToReturn:gsub(string.lower(RPNameInQuestsStandaloneAddon.RaceToChange .. "%."),string.lower(thisRaceName .. "."))
 			thisTextToReturn = thisTextToReturn:gsub(string.lower(RPNameInQuestsStandaloneAddon.RaceToChange .. "%?"),string.lower(thisRaceName .. "?"))
 			thisTextToReturn = thisTextToReturn:gsub(string.lower(RPNameInQuestsStandaloneAddon.RaceToChange .. "!"),string.lower(thisRaceName .. "!"))
+			thisTextToReturn = thisTextToReturn:gsub(string.lower(RPNameInQuestsStandaloneAddon.RaceToChange .. ";"),string.lower(thisRaceName .. ";"))
+			thisTextToReturn = thisTextToReturn:gsub(string.lower(RPNameInQuestsStandaloneAddon.RaceToChange .. ":"),string.lower(thisRaceName .. ":"))
 			
 			thisTextToReturn = thisTextToReturn:gsub(string.upper(", " .. RPNameInQuestsStandaloneAddon.RaceToChange),string.upper(", " .. thisRaceName))
 			thisTextToReturn = thisTextToReturn:gsub(string.upper(RPNameInQuestsStandaloneAddon.RaceToChange .. ","),string.upper(thisRaceName .. ","))
 			thisTextToReturn = thisTextToReturn:gsub(string.upper(RPNameInQuestsStandaloneAddon.RaceToChange .. "%."),string.upper(thisRaceName .. "."))
 			thisTextToReturn = thisTextToReturn:gsub(string.upper(RPNameInQuestsStandaloneAddon.RaceToChange .. "%?"),string.upper(thisRaceName .. "?"))
 			thisTextToReturn = thisTextToReturn:gsub(string.upper(RPNameInQuestsStandaloneAddon.RaceToChange .. "!"),string.upper(thisRaceName .. "!"))
+			thisTextToReturn = thisTextToReturn:gsub(string.upper(RPNameInQuestsStandaloneAddon.RaceToChange .. ";"),string.upper(thisRaceName .. ";"))
+			thisTextToReturn = thisTextToReturn:gsub(string.upper(RPNameInQuestsStandaloneAddon.RaceToChange .. ":"),string.upper(thisRaceName .. ":"))
 		
 		else
 		
@@ -286,18 +301,24 @@ function RPNameInQuestsStandaloneAddon.API:RPClassRename(textToRename)
 			thisTextToReturn = thisTextToReturn:gsub(RPNameInQuestsStandaloneAddon.ClassToChange .. "%.",thisClassName .. ".")
 			thisTextToReturn = thisTextToReturn:gsub(RPNameInQuestsStandaloneAddon.ClassToChange .. "%?",thisClassName .. "?")
 			thisTextToReturn = thisTextToReturn:gsub(RPNameInQuestsStandaloneAddon.ClassToChange .. "!",thisClassName .. "!")
+			thisTextToReturn = thisTextToReturn:gsub(RPNameInQuestsStandaloneAddon.ClassToChange .. ";",thisClassName .. ";")
+			thisTextToReturn = thisTextToReturn:gsub(RPNameInQuestsStandaloneAddon.ClassToChange .. ":",thisClassName .. ":")
 		
 			thisTextToReturn = thisTextToReturn:gsub(string.lower(", " .. RPNameInQuestsStandaloneAddon.ClassToChange),string.lower(", " .. thisClassName))
 			thisTextToReturn = thisTextToReturn:gsub(string.lower(RPNameInQuestsStandaloneAddon.ClassToChange .. ","),string.lower(thisClassName .. ","))
 			thisTextToReturn = thisTextToReturn:gsub(string.lower(RPNameInQuestsStandaloneAddon.ClassToChange .. "%."),string.lower(thisClassName .. "."))
 			thisTextToReturn = thisTextToReturn:gsub(string.lower(RPNameInQuestsStandaloneAddon.ClassToChange .. "%?"),string.lower(thisClassName .. "?"))
 			thisTextToReturn = thisTextToReturn:gsub(string.lower(RPNameInQuestsStandaloneAddon.ClassToChange .. "!"),string.lower(thisClassName .. "!"))
+			thisTextToReturn = thisTextToReturn:gsub(string.lower(RPNameInQuestsStandaloneAddon.ClassToChange .. ";"),string.lower(thisClassName .. ";"))
+			thisTextToReturn = thisTextToReturn:gsub(string.lower(RPNameInQuestsStandaloneAddon.ClassToChange .. ":"),string.lower(thisClassName .. ":"))
 			
 			thisTextToReturn = thisTextToReturn:gsub(string.upper(", " .. RPNameInQuestsStandaloneAddon.ClassToChange),string.upper(", " .. thisClassName))
 			thisTextToReturn = thisTextToReturn:gsub(string.upper(RPNameInQuestsStandaloneAddon.ClassToChange .. ","),string.upper(thisClassName .. ","))
 			thisTextToReturn = thisTextToReturn:gsub(string.upper(RPNameInQuestsStandaloneAddon.ClassToChange .. "%."),string.upper(thisClassName .. "."))
 			thisTextToReturn = thisTextToReturn:gsub(string.upper(RPNameInQuestsStandaloneAddon.ClassToChange .. "%?"),string.upper(thisClassName .. "?"))
 			thisTextToReturn = thisTextToReturn:gsub(string.upper(RPNameInQuestsStandaloneAddon.ClassToChange .. "!"),string.upper(thisClassName .. "!"))
+			thisTextToReturn = thisTextToReturn:gsub(string.upper(RPNameInQuestsStandaloneAddon.ClassToChange .. ";"),string.upper(thisClassName .. ";"))
+			thisTextToReturn = thisTextToReturn:gsub(string.upper(RPNameInQuestsStandaloneAddon.ClassToChange .. ":"),string.upper(thisClassName .. ":"))
 				
 		else
 		
@@ -410,7 +431,7 @@ function RPNameInQuestsStandaloneAddon.API:IsTextModifierEnabled(thisTextModifie
 end
 
 
--- Return true or false if the player's name, race or class is being modified by this addon. False if the player's OOC name/race/class is being used, true if using the TRP3 data.
+-- Return true or false if the player's name, race or class is being modified by this addon. False if the player's OOC name/race/class is being used, true if using the addon data.
 function RPNameInQuestsStandaloneAddon.API:IsUsingModifiedTextForType(thisTextType)
 	
 	thisTextType = tostring(thisTextType) or ""
