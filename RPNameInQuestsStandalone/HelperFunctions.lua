@@ -58,3 +58,19 @@ function RPNameInQuestsStandaloneAddon:IsTRP3ModuleEnabled()
 		return(TRP3_API and TRP3_API.module.isModuleLoaded("trp3_rpnameinquests"))
 	end
 end
+
+function RPNameInQuestsStandaloneAddon:IsCommonCharName()
+	return (UnitNameUnmodified("player") == "The" 
+		or UnitNameUnmodified("player") == "An" 
+		or UnitNameUnmodified("player") == "It"
+		or UnitNameUnmodified("player") == "Mr"
+		or UnitNameUnmodified("player") == "Mrs"
+		or UnitNameUnmodified("player") == "Miss"
+		or UnitNameUnmodified("player") == "Sir"
+		or UnitNameUnmodified("player") == "Lord"
+		or UnitNameUnmodified("player") == "Lady"
+		or UnitNameUnmodified("player") == "Count"
+		or UnitNameUnmodified("player") == "Countess"
+		or UnitNameUnmodified("player") == "Seer"
+	)
+end
