@@ -1,15 +1,14 @@
 local L = LibStub("AceLocale-3.0"):GetLocale("RPNameInQuestsStandaloneAddonLocale")
 
--- Aliases for the TRP3 version of the addon. Only does something if TRP3 is installed, but hte TRP3 RP Name addon is not
-
+-- Aliases for the TRP3 version of the addon. Only does something if the TRP3 RP Name addon is not installed/enabled.
 function RPNameInQuestsStandaloneAddon:CreateTRPAPIAliases()
 
 	if (not RPNameInQuestsStandaloneAddon:IsTRP3ModuleEnabled() and not (TRP3RPNameInQuests and TRP3RPNameInQuests.API)) then
 
-		TRP3RPNameInQuests = {}
+		TRP3RPNameInQuests = {
+			API = {}
+		}
 		
-		TRP3RPNameInQuests.API = {}
-
 		function TRP3RPNameInQuests.API:ShouldNotEditText(strict)
 			return RPNameInQuestsStandaloneAddon.API:ShouldNotEditText(strict)
 		end
@@ -66,6 +65,11 @@ function RPNameInQuestsStandaloneAddon:CreateTRPAPIAliases()
 			return RPNameInQuestsStandaloneAddon.API:IsUsingModifiedTextForType(thisTextType)
 		end
 
+		-- For DialogueUI
+		function TRP3_RPNameInQuests_CompleteRename(textToRename)
+			return RPNameInQuestsStandaloneAddon.API:CompleteRename(textToRename)
+		end
+		
 
 	end
 

@@ -5,7 +5,7 @@
 ## Author: ConineSpiritwolf
 ## SavedVariables: RPNameInQuestsStandaloneDB
 ## DefaultState: enabled
-## OptionalDeps: Ace3, CallbackHandler-1.0, LibDBIcon-1.0, LibDataBroker-1.1, 
+## OptionalDeps: Ace3, CallbackHandler-1.0, LibDBIcon-1.0, LibDataBroker-1.1, totalRP3, tRP3_RPNameInQuests, DialogueUI
 
 ## IconTexture: Interface\Icons\vas_namechange.blp
 ## X-Category: Roleplay
