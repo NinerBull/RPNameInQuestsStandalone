@@ -1,7 +1,7 @@
 ## Interface: 120107, 50504, 38002, 20506, 16001, 11509
 ## Title: RP Name in Quest Text Standalone
 ## Version: @project-version@
-## Notes: Customise what NPCs call your character in Quest Text and dialog.
+## Notes: Customise what NPCs call your character in quest text and dialogue.
 ## Author: ConineSpiritwolf
 ## SavedVariables: RPNameInQuestsStandaloneDB
 ## DefaultState: enabled
