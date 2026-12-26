@@ -237,7 +237,7 @@ function RPNameInQuestsStandaloneAddon:GenerateOptions()
 								order = 60,
 								width = "full",
 								name = L["RPNAME_TEXTMODIFY_RCPUNC_TITLE"],
-								desc = L["RPNAME_TEXTMODIFY_RCPUNC_HELP"]
+								desc = string.format(L["RPNAME_TEXTMODIFY_RCPUNC_HELP"], UnitClass("player"))
 							},
 						}
 					},
@@ -250,19 +250,6 @@ function RPNameInQuestsStandaloneAddon:GenerateOptions()
 						set = "SetAdvancedSetting",
 						inline = true,
 						args = {
-							--[[head = {
-								type = "header",
-								name = L["RPNAME_OPT_GROUP_ADVANCED"],
-								order = 0,
-								width = "full",
-							},
-							desc = {
-								type = "description",
-								fontSize = "small",
-								order = 10,
-								width = "full",
-								name = L["RPNAME_OPT_GROUP_ADVANCED_DESC"]
-							},]]
 							qtModMethod = {
 								type = "select",
 								name = L["RPNAME_ADVANCED_QTMETHOD_TITLE"],
