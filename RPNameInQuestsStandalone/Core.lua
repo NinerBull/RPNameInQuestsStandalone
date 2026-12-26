@@ -402,29 +402,29 @@ end
 
 function RPNameInQuestsStandaloneAddon:GetPlayerOOCName()
 	
-	if (self:GetPlayerOOCFirstName() and self:GetPlayerOOCLastName() and (RegionalUniqueNamesEnabled and RegionalUniqueNamesEnabled())) then
-		return (string.join(" ", self:GetPlayerOOCFirstName(), self:GetPlayerOOCLastName()))
+	if (RegionalUniqueNamesEnabled and RegionalUniqueNamesEnabled()) then
+		return (string.join((Constants and Constants.CharacterNameSeparatorConsts and Constants.CharacterNameSeparatorConsts.CHARACTERNAME_SURNAME_SEPARATOR) or " ", self:GetPlayerOOCFirstName(), self:GetPlayerOOCLastName()))
 	else
 		return (self:GetPlayerOOCFirstName())
 	end
 
 end
 
-
 function RPNameInQuestsStandaloneAddon:GetPlayerOOCFirstName()
 	
-	local thisFirstName, thisLastName = UnitNameUnmodified("player")
+	local thisFirstName, _ = UnitNameUnmodified("player")
 	return (thisFirstName)
+	
 end
-
 
 function RPNameInQuestsStandaloneAddon:GetPlayerOOCLastName()
 	
-	local thisFirstName, thisLastName
+	local _, thisLastName
 	if (RegionalUniqueNamesEnabled and RegionalUniqueNamesEnabled()) then
-		thisFirstName, thisLastName = UnitNameUnmodified("player")
+		_, thisLastName = UnitNameUnmodified("player")
 		return (thisLastName)
 	end
+	
 end
 
 
