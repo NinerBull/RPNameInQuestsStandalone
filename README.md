@@ -14,8 +14,20 @@ This addon enhances questing immersion by letting you choose what Name, Race and
 *   Replaces your Character's First Name with your Last Name, Full Name or a Custom Name in Quests, Gossip Text, and Says/Yells/Emotes from NPCs!
 *   Optionally, replace your Race and Class Name (e.g. `Orc / Warrior`) with a custom Race and Class (e.g. `Ogre / Brawler`) in the same text.
 
+## Compatibility
+* **Midnight** - 12.1.7
+* **MoP Classic** - 5.5.4
+* **TBC Classic** - 2.5.6
+* **Forever** - 1.60.1
+* **Classic Era** - 1.15.9
+
 ## Installation
-Download the latest version below, and unzip it in your `<warcraft>\<_version_>\Interface\Addons` folder if installing manually.
+Download the latest version from one of the places below, and unzip it in your `<warcraft>\<_version_>\Interface\Addons` folder if installing manually.
+* [CurseForge](https://www.curseforge.com/wow/addons/rpnameinquests)
+* [WoWInterface](https://www.wowinterface.com/downloads/info27421-RPNameinQuestTextStandalone.html)
+* [Wago](https://addons.wago.io/addons/rpnameinquests)
+* [GitHub](https://github.com/NinerBull/RPNameInQuestsStandalone/releases/latest)
+* Or put `https://github.com/NinerBull/RPNameInQuestsStandalone` into your favourite Addon Manager
 
 ## Configuration
 Once installed, a new section will be added into the Addon Settings window.
