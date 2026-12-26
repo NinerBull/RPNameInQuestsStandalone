@@ -11,6 +11,8 @@ L["RPNAME_OPT_CUSTOM"] = "Custom (*)"
 L["RPNAME_OPT_GROUP_CHARACTER"] = "Character Settings"
 L["RPNAME_OPT_GROUP_CHARACTER_DESC"] = "Change Character Specific Settings."
 L["RPNAME_OPT_GROUP_CHARACTER_DESC2"] = "What Name, Race and Class should NPCs refer to %s as?"
+L["RPNAME_OPT_GROUP_CHARACTERNAME"] = "%s's Settings"
+
 
 L["RPNAME_OPT_NAMEFORMAT"] = "Name Format"
 L["RPNAME_OPT_NAMEFORMAT_DESC"] = "Select what Name NPCs should refer you to as."
@@ -29,6 +31,9 @@ L["RPNAME_OPT_CLASSFORMAT_CUSTOM_DESC"] = "Enter the Class you want NPCs to refe
 
 L["RPNAME_OPT_NAMEPUNC"] = "Only modify Character Name adjacent to punctuation"
 L["RPNAME_OPT_NAMEPUNC_DESC"] = "If checked, your character name will only be modified in quest text if it is next to a full stop, comma, question mark, or exclamation mark.\n\nFor example, if your character name is 'The', then 'Thank you for the help, The!' would be replaced, as the exclamation mark is next to your character name, but 'The situation is dire.' would not."
+
+L["RPNAME_OPT_GROUP_ADDON"] = "Addon Settings"
+L["RPNAME_OPT_GROUP_ADDON_DESC"] = "Change Account Wide Settings for this addon."
 
 L["RPNAME_OPT_GROUP_TEXTMODIFY"] = "Text to Modify"
 L["RPNAME_OPT_GROUP_TEXTMODIFY_DESC"] = "Select which text this addon should modify to include your selected Name/Race/Class."
