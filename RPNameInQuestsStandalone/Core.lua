@@ -25,6 +25,8 @@ function RPNameInQuestsStandaloneAddon:OnEnable()
 		self:GenerateOptions()
 		AC:RegisterOptionsTable("RPNameInQuestsStandaloneAddon_Options", self.optionsData)
 		self.optionsFrame = ACD:AddToBlizOptions("RPNameInQuestsStandaloneAddon_Options", L["RPNAME_ADDONNAME_SHORT"])
+		
+		self:SetUpAddonCompartment()
 
 		local eventRegisterArray = {
 			"ITEM_TEXT_READY",
