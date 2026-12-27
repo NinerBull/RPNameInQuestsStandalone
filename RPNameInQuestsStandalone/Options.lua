@@ -32,7 +32,7 @@ function RPNameInQuestsStandaloneAddon:GenerateDefaultDB()
 			customClassNameText = "",
 			customRaceName = 1,
 			customRaceNameText = "",
-			namePunctuation = (RPNameInQuestsStandaloneAddon:IsCommonCharName())
+			namePunctuation = (RPNameInQuestsStandaloneAddon:ShouldNameCheckPunct())
 		}
 	}
 

@@ -59,18 +59,14 @@ function RPNameInQuestsStandaloneAddon:IsTRP3ModuleEnabled()
 	end
 end
 
-function RPNameInQuestsStandaloneAddon:IsCommonCharName()
-	return (UnitNameUnmodified("player") == "The" 
-		or UnitNameUnmodified("player") == "An" 
-		or UnitNameUnmodified("player") == "It"
-		or UnitNameUnmodified("player") == "Mr"
-		or UnitNameUnmodified("player") == "Mrs"
-		or UnitNameUnmodified("player") == "Miss"
-		or UnitNameUnmodified("player") == "Sir"
-		or UnitNameUnmodified("player") == "Lord"
-		or UnitNameUnmodified("player") == "Lady"
+function RPNameInQuestsStandaloneAddon:ShouldNameCheckPunct()
+	return (string.len(UnitNameUnmodified("player")) <= 4
 		or UnitNameUnmodified("player") == "Count"
 		or UnitNameUnmodified("player") == "Countess"
 		or UnitNameUnmodified("player") == "Seer"
-	)
+		or UnitNameUnmodified("player") == "Farseer"
+		or UnitNameUnmodified("player") == "Archdruid"
+		or UnitNameUnmodified("player") == "Archmage"
+		or UnitNameUnmodified("player") == "Light"
+	) or false
 end
