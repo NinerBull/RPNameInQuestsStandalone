@@ -1,1 +1,1 @@
-- First Beta Release!
+- First Release!
